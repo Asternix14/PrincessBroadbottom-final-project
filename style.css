@@ -1,7 +1,7 @@
 /* 
 
 CLIENT TOKENS ↓
-Swap these for the next podcast client. (PBO: black and white, no color accent)
+Swap these for the next podcast client. (PBO: black and white, gold accent from the logo)
 
 */
 
@@ -12,8 +12,8 @@ Swap these for the next podcast client. (PBO: black and white, no color accent)
   --color-border: #262626;
   --color-text: #ffffff;
   --color-muted: #a3a3a3;
-  --color-accent: #ffffff;
-  --color-accent-hover: #d4d4d4;
+  --color-accent: #cc973c;
+  --color-accent-hover: #e0b25a;
   --font-main: "Inter", system-ui, sans-serif;
   --font-heading: "Oswald", "Inter", sans-serif;
 }
@@ -170,16 +170,8 @@ nav {
 }
 
 .nav__logo--img {
-  width: 36px;
-  margin-right: 12px;
-}
-
-.nav__logo--text {
-  font-family: var(--font-heading);
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  text-transform: uppercase;
+  width: auto;
+  height: 48px;
 }
 
 .nav__links {
@@ -857,12 +849,7 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .nav__logo--img {
-    width: 32px;
-    margin-right: 8px;
-  }
-
-  .nav__logo--text {
-    font-size: 18px;
+    height: 40px;
   }
 
   .section__title {
