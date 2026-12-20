@@ -186,6 +186,53 @@
         </div>
       </section>
 
+      <section id="contact">
+        <div class="container">
+          <div class="row__narrow contact__row">
+            <h2 class="section__title">Get In <span class="accent">Touch</span></h2>
+            <p class="section__para">Guest pitches, sponsorships, or fan mail.</p>
+            <!-- PLACEHOLDER: replace YOUR_FORM_ID with a real Formspree (or Netlify Forms) endpoint -->
+            <form class="contact__form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+              <div class="contact__form--row">
+                <input class="contact__input" type="text" name="name" placeholder="Name" aria-label="Name" required />
+                <input class="contact__input" type="email" name="email" placeholder="Email" aria-label="Email" required />
+              </div>
+              <select class="contact__input" name="topic" aria-label="Topic">
+                <option>Fan mail</option>
+                <option>Be a guest</option>
+                <option>Sponsorship</option>
+                <option>Other</option>
+              </select>
+              <textarea class="contact__input contact__textarea" name="message" placeholder="Message" aria-label="Message" required></textarea>
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="row footer__row">
+        <div class="footer__brand">
+          <span class="footer__name">PrincessBroadbottom Podcast</span>
+          <p class="footer__para">PLACEHOLDER: One-line show description.</p>
+        </div>
+        <div class="footer__links">
+          <a href="#episodes" class="footer__link">Episodes</a>
+          <a href="#about" class="footer__link">About</a>
+          <a href="#subscribe" class="footer__link">Subscribe</a>
+          <a href="#contact" class="footer__link">Contact</a>
+        </div>
+        <!-- PLACEHOLDER: social links -->
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="Instagram">IG</a>
+          <a href="#" class="footer__social" aria-label="TikTok">TT</a>
+          <a href="#" class="footer__social" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> The PrincessBroadbottom Podcast. All rights reserved.</p>
+    </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
