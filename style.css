@@ -521,3 +521,61 @@ EPISODES ↓
   color: var(--color-text);
 }
 
+/* 
+
+ABOUT ↓
+
+*/
+
+#about {
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.about__row {
+  display: flex;
+  align-items: center;
+}
+
+.about__img--wrapper {
+  width: 40%;
+  margin-right: 64px;
+}
+
+.about__img {
+  border-radius: 8px;
+  filter: grayscale(100%);
+}
+
+.about__content {
+  width: 60%;
+}
+
+.about__stats {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.about__stat {
+  display: flex;
+  flex-direction: column;
+  margin-right: 48px;
+  margin-bottom: 16px;
+}
+
+.about__stat--number {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.about__stat--label {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
