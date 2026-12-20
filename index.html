@@ -83,6 +83,60 @@
     </section>
 
     <main>
+      <section id="episodes">
+        <div class="container">
+          <div class="row">
+            <div class="section__head">
+              <h2 class="section__title">Recent Episodes</h2>
+              <a href="#episodes" class="section__link">View all</a>
+            </div>
+            <!-- PLACEHOLDER: categories. Each .episode's data-category must match a chip's data-filter -->
+            <div class="chips">
+              <button class="chip chip--active" data-filter="all" onclick="filterEpisodes(this)">All</button>
+              <button class="chip" data-filter="guests" onclick="filterEpisodes(this)">Guests</button>
+              <button class="chip" data-filter="storytime" onclick="filterEpisodes(this)">Storytime</button>
+              <button class="chip" data-filter="hot-takes" onclick="filterEpisodes(this)">Hot Takes</button>
+            </div>
+            <div class="episodes">
+              <!-- Copy one .episode block per episode, newest first -->
+              <article class="episode" data-category="hot-takes">
+                <figure class="episode__img--wrapper">
+                  <img class="episode__img" src="assets/cover-art.svg" alt="" loading="lazy" />
+                </figure>
+                <div class="episode__content">
+                  <p class="episode__meta">Dec 15, 2026 · EP 03</p>
+                  <h3 class="episode__title">PLACEHOLDER: Latest Episode Title</h3>
+                  <p class="episode__para">PLACEHOLDER: One or two lines describing the episode.</p>
+                  <a href="#" class="episode__link">Listen to the Episode</a>
+                </div>
+              </article>
+              <article class="episode" data-category="guests">
+                <figure class="episode__img--wrapper">
+                  <img class="episode__img" src="assets/cover-art.svg" alt="" loading="lazy" />
+                </figure>
+                <div class="episode__content">
+                  <p class="episode__meta">Dec 8, 2026 · EP 02</p>
+                  <h3 class="episode__title">PLACEHOLDER: Second Episode Title</h3>
+                  <p class="episode__para">PLACEHOLDER: One or two lines describing the episode.</p>
+                  <a href="#" class="episode__link">Listen to the Episode</a>
+                </div>
+              </article>
+              <article class="episode" data-category="storytime">
+                <figure class="episode__img--wrapper">
+                  <img class="episode__img" src="assets/cover-art.svg" alt="" loading="lazy" />
+                </figure>
+                <div class="episode__content">
+                  <p class="episode__meta">Dec 1, 2026 · EP 01</p>
+                  <h3 class="episode__title">PLACEHOLDER: Pilot Episode Title</h3>
+                  <p class="episode__para">PLACEHOLDER: One or two lines describing the episode.</p>
+                  <a href="#" class="episode__link">Listen to the Episode</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
     <script src="script.js"></script>
   </body>
 </html>
