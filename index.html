@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- PLACEHOLDER: confirm the show's real name and tagline -->
+    <title>The PrincessBroadbottom Podcast</title>
+    <meta
+      name="description"
+      content="PLACEHOLDER: One-sentence description of the PrincessBroadbottom podcast."
+    />
+    <meta property="og:title" content="The PrincessBroadbottom Podcast" />
+    <meta
+      property="og:description"
+      content="PLACEHOLDER: One-sentence description of the PrincessBroadbottom podcast."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/cover-art.svg" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="landing">
+      <nav>
+        <div class="row nav__row">
+          <a href="#landing" class="nav__logo">
+            <img class="nav__logo--img" src="assets/logo.svg" alt="PrincessBroadbottom podcast logo" />
+            <span class="nav__logo--text">Princess<span class="accent">Broadbottom</span></span>
+          </a>
+          <div class="nav__links">
+            <a href="#episodes" class="nav__link">Episodes</a>
+            <a href="#about" class="nav__link">About</a>
+            <a href="#subscribe" class="nav__link">Subscribe</a>
+            <a href="#contact" class="nav__link">Contact</a>
+            <a href="#latest" class="nav__link nav__link--primary">Listen Now</a>
+          </div>
+          <button class="btn__menu" onclick="openMenu()" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </nav>
+      <div class="modal">
+        <button class="btn__menu btn__menu--close" onclick="closeMenu()" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <div class="modal__links">
+          <a href="#episodes" class="modal__link" onclick="closeMenu()">Episodes</a>
+          <a href="#about" class="modal__link" onclick="closeMenu()">About</a>
+          <a href="#subscribe" class="modal__link" onclick="closeMenu()">Subscribe</a>
+          <a href="#contact" class="modal__link" onclick="closeMenu()">Contact</a>
+          <a href="#latest" class="modal__link modal__link--primary" onclick="closeMenu()">Listen Now</a>
+        </div>
+      </div>
+      <header>
+        <div class="container">
+          <div class="row header__row">
+            <div class="header__content">
+              <h4 class="section__tag">NEW EPISODES EVERY WEEK</h4>
+              <!-- PLACEHOLDER: headline and intro copy -->
+              <h1 class="header__title">
+                Big laughs, bold takes, and a little <span class="accent">royal drama.</span>
+              </h1>
+              <p class="header__para">
+                PLACEHOLDER: Two sentences about what the show is, who it's for, and why
+                people should hit play.
+              </p>
+              <div class="header__btns">
+                <a href="#latest" class="btn">Play Latest Episode</a>
+                <a href="#subscribe" class="btn btn--outline">Subscribe</a>
+              </div>
+            </div>
+            <figure class="header__img--wrapper">
+              <img class="header__img" src="assets/cover-art.svg" alt="PrincessBroadbottom podcast cover art (placeholder)" />
+            </figure>
+          </div>
+        </div>
+      </header>
+    </section>
+
+    <main>
+      <section id="latest">
+        <div class="row">
+          <div class="latest">
+            <div class="latest__img--wrapper">
+              <img class="latest__img" src="assets/cover-art.svg" alt="" />
+            </div>
+            <div class="latest__content">
+              <h4 class="latest__tag">LATEST EPISODE · EP 03</h4>
+              <h3 class="latest__title">PLACEHOLDER: Latest Episode Title</h3>
+              <p class="latest__para">
+                PLACEHOLDER: Short summary of the newest episode.
+              </p>
+              <!-- PLACEHOLDER: replace src with the real episode audio URL, or swap for the host's embed player -->
+              <audio class="latest__player" controls preload="none" src="">
+                Your browser does not support audio playback.
+              </audio>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="episodes">
+        <div class="container">
+          <div class="row">
+            <h4 class="section__tag">EPISODES</h4>
+            <h2 class="section__title">Catch Up On Every <span class="accent">Episode.</span></h2>
+            <p class="section__para">PLACEHOLDER: Sample episodes below. Swap in the real list.</p>
+            <div class="episodes">
+              <!-- Copy one .episode block per episode, newest first -->
+              <article class="episode">
+                <div class="episode__number">03</div>
+                <div class="episode__content">
+                  <p class="episode__meta">Dec 15, 2026 · 48 min</p>
+                  <h3 class="episode__title">PLACEHOLDER: Latest Episode Title</h3>
+                  <p class="episode__para">PLACEHOLDER: One or two lines describing the episode.</p>
+                </div>
+                <a href="#" class="episode__link" aria-label="Listen to episode 3">Listen</a>
+              </article>
+              <article class="episode">
+                <div class="episode__number">02</div>
+                <div class="episode__content">
+                  <p class="episode__meta">Dec 8, 2026 · 52 min</p>
+                  <h3 class="episode__title">PLACEHOLDER: Second Episode Title</h3>
+                  <p class="episode__para">PLACEHOLDER: One or two lines describing the episode.</p>
+                </div>
+                <a href="#" class="episode__link" aria-label="Listen to episode 2">Listen</a>
+              </article>
+              <article class="episode">
+                <div class="episode__number">01</div>
+                <div class="episode__content">
+                  <p class="episode__meta">Dec 1, 2026 · 41 min</p>
+                  <h3 class="episode__title">PLACEHOLDER: Pilot Episode Title</h3>
+                  <p class="episode__para">PLACEHOLDER: One or two lines describing the episode.</p>
+                </div>
+                <a href="#" class="episode__link" aria-label="Listen to episode 1">Listen</a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="container">
+          <div class="row about__row">
+            <figure class="about__img--wrapper">
+              <img class="about__img" src="assets/host.svg" alt="Photo of the host (placeholder)" loading="lazy" />
+            </figure>
+            <div class="about__content">
+              <h4 class="section__tag">ABOUT THE SHOW</h4>
+              <h2 class="section__title">Meet Your <span class="accent">Host.</span></h2>
+              <p class="section__para">
+                PLACEHOLDER: A short bio of PrincessBroadbottom. Who they are, how the show
+                started, and what listeners can expect each week.
+              </p>
+              <!-- PLACEHOLDER: real episode and listener counts -->
+              <ul class="about__stats">
+                <li class="about__stat">
+                  <span class="about__stat--number">00+</span>
+                  <span class="about__stat--label">Episodes</span>
+                </li>
+                <li class="about__stat">
+                  <span class="about__stat--number">00K</span>
+                  <span class="about__stat--label">Listeners</span>
+                </li>
+                <li class="about__stat">
+                  <span class="about__stat--number">Weekly</span>
+                  <span class="about__stat--label">New Drops</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="subscribe">
+        <div class="container">
+          <div class="row__narrow subscribe__row">
+            <h4 class="section__tag">SUBSCRIBE</h4>
+            <h2 class="section__title">Listen Wherever You <span class="accent">Listen.</span></h2>
+            <p class="section__para">Never miss an episode. Follow the show on your favorite app.</p>
+            <!-- PLACEHOLDER: replace every href with the show's real links; delete any platform it's not on -->
+            <div class="platforms">
+              <a href="#" class="platform" target="_blank" rel="noopener">Apple Podcasts</a>
+              <a href="#" class="platform" target="_blank" rel="noopener">Spotify</a>
+              <a href="#" class="platform" target="_blank" rel="noopener">YouTube</a>
+              <a href="#" class="platform" target="_blank" rel="noopener">Pocket Casts</a>
+              <a href="#" class="platform" target="_blank" rel="noopener">RSS Feed</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="container">
+          <div class="row__narrow contact__row">
+            <h4 class="section__tag">CONTACT</h4>
+            <h2 class="section__title">Say <span class="accent">Hello.</span></h2>
+            <p class="section__para">Guest pitches, sponsorships, or just fan mail. Drop a note below.</p>
+            <!-- PLACEHOLDER: replace YOUR_FORM_ID with a real Formspree (or Netlify Forms) endpoint -->
+            <form class="contact__form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+              <div class="contact__form--row">
+                <input class="contact__input" type="text" name="name" placeholder="Your name" aria-label="Your name" required />
+                <input class="contact__input" type="email" name="email" placeholder="Your email" aria-label="Your email" required />
+              </div>
+              <select class="contact__input" name="topic" aria-label="Topic">
+                <option>Fan mail</option>
+                <option>Be a guest</option>
+                <option>Sponsorship</option>
+                <option>Other</option>
+              </select>
+              <textarea class="contact__input contact__textarea" name="message" placeholder="Your message" aria-label="Your message" required></textarea>
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="row footer__row">
+        <a href="#landing" class="nav__logo">
+          <img class="nav__logo--img" src="assets/logo.svg" alt="" />
+          <span class="nav__logo--text">Princess<span class="accent">Broadbottom</span></span>
+        </a>
+        <div class="footer__links">
+          <a href="#episodes" class="footer__link">Episodes</a>
+          <a href="#about" class="footer__link">About</a>
+          <a href="#subscribe" class="footer__link">Subscribe</a>
+          <a href="#contact" class="footer__link">Contact</a>
+        </div>
+        <!-- PLACEHOLDER: social links -->
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="Instagram">IG</a>
+          <a href="#" class="footer__social" aria-label="TikTok">TT</a>
+          <a href="#" class="footer__social" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> The PrincessBroadbottom Podcast. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
