@@ -763,3 +763,269 @@ footer {
   margin-top: 32px;
 }
 
+/* 
+
+MOBILE RESPONSIVENESS ↓
+
+*/
+
+@media (max-width: 1280px) {
+  .header__title {
+    font-size: 64px;
+  }
+
+  .section__title {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .nav__links {
+    display: none;
+  }
+
+  .btn__menu {
+    display: block;
+  }
+
+  .header__title {
+    font-size: 56px;
+  }
+
+  .episode {
+    width: calc(50% - 24px);
+  }
+
+  .footer__row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer__links {
+    margin: 24px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .header__title {
+    font-size: 48px;
+  }
+
+  .about__row {
+    flex-direction: column;
+  }
+
+  .about__img--wrapper {
+    width: 60%;
+    margin-right: 0;
+    margin-bottom: 48px;
+  }
+
+  .about__content {
+    width: 100%;
+  }
+
+  .featured__img--wrapper {
+    width: 120px;
+    margin-right: 24px;
+  }
+
+  .featured__title {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 56px 0;
+  }
+
+  section {
+    padding: 0 20px;
+  }
+
+  section[id] {
+    scroll-margin-top: 64px;
+  }
+
+  nav {
+    padding: 12px 20px;
+  }
+
+  .nav__logo--img {
+    width: 32px;
+    margin-right: 8px;
+  }
+
+  .nav__logo--text {
+    font-size: 18px;
+  }
+
+  .section__title {
+    font-size: 32px;
+  }
+
+  .section__para {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Hero: big title, compact player card */
+  header .container {
+    padding-top: 112px;
+    padding-bottom: 32px;
+  }
+
+  .header__title {
+    font-size: 30px;
+    letter-spacing: 1px;
+  }
+
+  .header__title .accent {
+    font-size: 48px;
+  }
+
+  .header__para {
+    font-size: 16px;
+    margin-bottom: 32px;
+  }
+
+  .featured {
+    padding: 16px;
+  }
+
+  .featured__img--wrapper {
+    width: 72px;
+    margin-right: 16px;
+    align-self: flex-start;
+  }
+
+  .featured__title {
+    font-size: 20px;
+  }
+
+  .featured__meta {
+    margin-bottom: 12px;
+  }
+
+  .featured__player {
+    margin-left: -88px;
+    width: calc(100% + 88px);
+  }
+
+  /* Episodes: compact list rows, chips scroll sideways */
+  #episodes .container {
+    padding-top: 32px;
+  }
+
+  .chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin: 0 -20px 24px;
+    padding: 0 20px;
+    scrollbar-width: none;
+  }
+
+  .chip {
+    flex-shrink: 0;
+  }
+
+  .episodes {
+    margin: 0;
+  }
+
+  .episode {
+    width: 100%;
+    margin: 0 0 12px;
+    display: flex;
+    align-items: center;
+  }
+
+  .episode__img--wrapper {
+    width: 88px;
+    flex-shrink: 0;
+  }
+
+  .episode__content {
+    padding: 12px 16px;
+  }
+
+  .episode__meta {
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+
+  .episode__title {
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+
+  .episode__para {
+    display: none;
+  }
+
+  .episode__link {
+    font-size: 12px;
+  }
+
+  /* About: no big photo, stats in one row */
+  .about__img--wrapper {
+    display: none;
+  }
+
+  .about__stats {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+
+  .about__stat {
+    margin-right: 0;
+  }
+
+  .about__stat--number {
+    font-size: 28px;
+  }
+
+  .about__stat--label {
+    font-size: 12px;
+  }
+
+  /* Subscribe: two-column button grid */
+  .platform {
+    width: calc(50% - 8px);
+    margin: 4px;
+    padding: 14px 8px;
+    font-size: 13px;
+  }
+
+  /* Contact: stacked fields */
+  .contact__form--row {
+    flex-direction: column;
+  }
+
+  .contact__form--row .contact__input {
+    width: 100%;
+  }
+
+  /* Footer: burger menu covers navigation */
+  footer {
+    padding: 40px 20px 24px;
+  }
+
+  .footer__links {
+    display: none;
+  }
+
+  .footer__socials {
+    margin-top: 16px;
+  }
+
+  .footer__social {
+    margin: 0 4px;
+  }
+}
