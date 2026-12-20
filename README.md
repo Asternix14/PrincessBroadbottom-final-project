@@ -1,4 +1,4 @@
-# PrincessBroadbottom Podcast Site
+# PBO Podcast Site (Princess Broadbottom Organization)
 
 Plain HTML, CSS and JS. Open `index.html` in a browser. No build step.
 
