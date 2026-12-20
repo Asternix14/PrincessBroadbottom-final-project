@@ -332,14 +332,18 @@ header .container {
 }
 
 .header__title {
-  font-size: 72px;
+  font-size: 112px;
   font-weight: 700;
   letter-spacing: 2px;
   margin-bottom: 16px;
 }
 
-.header__title .accent {
-  display: block;
+.header__tag {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  color: var(--color-muted);
+  margin-bottom: 24px;
 }
 
 .header__para {
@@ -376,7 +380,7 @@ header .container {
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 2px;
-  color: var(--color-accent);
+  color: var(--color-muted);
   margin-bottom: 8px;
 }
 
@@ -771,7 +775,7 @@ MOBILE RESPONSIVENESS ↓
 
 @media (max-width: 1280px) {
   .header__title {
-    font-size: 64px;
+    font-size: 96px;
   }
 
   .section__title {
@@ -789,7 +793,7 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .header__title {
-    font-size: 56px;
+    font-size: 88px;
   }
 
   .episode {
@@ -808,7 +812,7 @@ MOBILE RESPONSIVENESS ↓
 
 @media (max-width: 768px) {
   .header__title {
-    font-size: 48px;
+    font-size: 80px;
   }
 
   .about__row {
@@ -882,12 +886,12 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .header__title {
-    font-size: 30px;
-    letter-spacing: 1px;
+    font-size: 64px;
   }
 
-  .header__title .accent {
-    font-size: 48px;
+  .header__tag {
+    font-size: 13px;
+    letter-spacing: 2px;
   }
 
   .header__para {
